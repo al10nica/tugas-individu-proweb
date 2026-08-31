@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book Side</title>
+
+    <style>
+
+        /* =========================
+           TAMPILAN DASAR
+           ========================= */
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f7f3ee;
+            color: hwb(27 21% 75%);
+        }
+
+
+        /* =========================
+           LAYOUT UTAMA
+           ========================= */
+
+        .web-layout {
+            width: 90%;
+            max-width: 1100px;
+            margin: 40px auto;
+            border-collapse: collapse;
+            background-color: white;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+        }
+
+
+        /* =========================
+           HEADER
+           ========================= */
+
+        .header {
+            text-align: center;
+            padding: 45px 20px;
+            background-color: #e8ded3;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 42px;
+            letter-spacing: 5px;
+        }
+
+        .header p {
+            margin-top: 10px;
+            font-size: 16px;
+        }
+
+
+        /* =========================
+           MENU
+           ========================= */
+
+        .menu {
+            text-align: center;
+            padding: 18px;
+            background-color: #4d4842;
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+        }
+
+        .menu a:hover {
+            color: #e8ded3;
+        }
+
+
+        /* =========================
+           SIDEBAR
+           ========================= */
+
+        .sidebar {
+            width: 25%;
+            vertical-align: top;
+            padding: 30px;
+            background-color: #f0ebe5;
+        }
+
+        .sidebar h2 {
+            font-size: 20px;
+            margin-top: 0;
+        }
+
+        .sidebar ul,
+        .sidebar ol {
+            padding-left: 20px;
+            line-height: 2;
+        }
+
+
+        /* =========================
+           CONTENT
+           ========================= */
+
+        .content {
+            width: 75%;
+            vertical-align: top;
+            padding: 40px;
+        }
+
+        .content h1 {
+            font-size: 32px;
+            margin-top: 0;
+        }
+
+        .content h2 {
+            margin-top: 35px;
+            font-size: 24px;
+        }
+
+        .content p {
+            line-height: 1.8;
+        }
+
+
+        /* =========================
+           BOOK CARDS
+           ========================= */
+
+        .book-list {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .book {
+            flex: 1;
+            min-width: 180px;
+            padding: 20px;
+            background-color: #f4eee8;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .book:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .book h3 {
+            margin-top: 0;
+        }
+
+
+        /* =========================
+           LINK
+           ========================= */
+
+        .content a {
+            color: #6d5a48;
+            font-weight: bold;
+        }
+
+
+        /* =========================
+           FOOTER
+           ========================= */
+
+        .footer {
+            text-align: center;
+            padding: 18px;
+            background-color: #4d4842;
+            color: white;
+        }
+
+        .footer p {
+            margin: 0;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+    <table class="web-layout">
+
+        <!-- HEADER -->
+        <tr>
+            <td colspan="2" class="header">
+
+                <h1>BOOK SIDE</h1>
+
+                <p>
+                    Finding Your Next Book
+                </p>
+
+            </td>
+        </tr>
+
+
+        <!-- MAIN MENU -->
+        <tr>
+            <td colspan="2" class="menu">
+
+                <a href="index.html">Home</a>
+
+                <a href="#books">Books</a>
+
+                <a href="#categories">Categories</a>
+
+                <a href="#contact">Contact</a>
+
+            </td>
+        </tr>
+
+
+        <!-- SIDEBAR & CONTENT -->
+        <tr>
+
+            <!-- SIDEBAR -->
+            <td class="sidebar">
+
+                <h2>Categories</h2>
+
+                <ul>
+                    <li>Fiction</li>
+                    <li>Romance</li>
+                    <li>Mystery</li>
+                    <li>Fantasy</li>
+                    <li>Science Fiction</li>
+                </ul>
+
+
+                <h2>Explore Books</h2>
+
+                <ol>
+                    <li>New Releases</li>
+                    <li>Best Sellers</li>
+                    <li>Popular Genres</li>
+                </ol>
+
+            </td>
+
+
+            <!-- ISI KONTEN -->
+            <td class="content">
+
+                <h1>Welcome Readers!</h1>
+
+                <p>
+                    Book Side is a space where readers can explore
+                    various book genres, discover new story and find 
+                    the perfect book for their next read list.
+                </p>
+
+
+                <h2 id="books">Most Read Today</h2>
+
+                <div class="book-list">
+
+                    <div class="book">
+
+                        <h3>Laut Bercerita </h3>
+                        <h6>By: Leila S.Chudori</h6>
+
+                        <p>
+                        The story of Laut and his friends, who fought 
+                        for justice only to face abduction and loss.
+                        </p>
+
+                    </div>
+
+
+                    <div class="book">
+
+                        <h3>Namaku Alam</h3>
+                        <h6>By: Leila S.Chudori</H6>
+
+                        <p>
+                           The story of Alam trying to understand his family's past and
+                           looking for answers about his missing father.
+                        </p>
+
+                    </div>
+
+
+                    <div class="book">
+
+                        <h3>Hujan</h3>
+                        <h6>By: Tere Liye</h6>
+                        <p>
+                            The story of Lail navigating life after 
+                            a massive disaster, a tale of loss, friendship, and love.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <h2 id="categories">Why We Should Read Books?</h2>
+
+                <p>
+                    Reading books can increase our knowledge,
+                    improve our imagination, and discover
+                    new perspectives.
+                </p>
+
+
+                <h2 id="contact">Contact</h2>
+
+                <p>
+                    Want to explore more?
+
+                    Visit
+                    <a href="https://www.google.com" target="_blank">
+                        Google
+                    </a>
+                    to find more information about books.
+                </p>
+
+            </td>
+
+        </tr>
+
+
+        <!-- FOOTER -->
+        <tr>
+
+            <td colspan="2" class="footer">
+
+                <p>
+                    &copy; 2026 Book Side.
+                </p>
+
+            </td>
+
+        </tr>
+
+    </table>
+
+</body>
+
+</html>
